@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/:path*',
-        destination: 'http://yantralibrary.com/:path*',
+        destination: 'https://yantralibrary.com/:path*',
         permanent: true, // This issues a 301 redirect
       },
     ]
